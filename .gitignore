@@ -1,0 +1,9 @@
+.venv/
+build/
+# The executable is published as a GitHub release asset, not committed.
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Backups made while testing locally
+/Flowise_Workspace_2*

@@ -1,0 +1,18 @@
+[project]
+name = "flowise-backup"
+version = "1.0.0a1"  # PEP 440 spelling of 1.0.0-alpha.1
+description = "Read-only Flowise workspace configuration backup for Windows"
+requires-python = ">=3.12"
+dependencies = [
+    "customtkinter==6.0.0",
+    "darkdetect==0.8.0",
+    "packaging==26.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+markers = [
+    "gui: needs a Tk display (Windows desktop session)",
+]
